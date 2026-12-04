@@ -10,6 +10,8 @@ CARDS = [
      "R² 0.412 → 0.655", "위치 통제로 누락변수 편의 측정", ["Regression", "VIF", "Interaction"], "#45aaf2", True),
     ("subway", "🚇", "Subway × Weather", "비 오는 날 지하철 승객은 줄어들까?",
      "비 효과 −2.3%", "교란 5단계 통제 · 예측 MAPE 2.92%", ["Regression", "Time Series", "RF"], "#26de81", True),
+    ("fraud", "💳", "Card Fraud Detection", "사기 0.12%, 어떤 숫자를 믿어야 할까?",
+     "상위 100건 중 58건 적중", "PR-AUC 무작위의 97배 · 검증 함정 3종", ["Imbalanced", "Boosting", "Cost Analysis"], "#fc5c65", True),
 ]
 FONT = "'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
 

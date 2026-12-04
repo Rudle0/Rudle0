@@ -40,6 +40,7 @@
 <p align="center">
   <a href="https://github.com/Rudle0/seoul-apt-price"><img src="assets/card_apt.svg" width="49%" alt="Seoul Apartment Price"/></a>
   <a href="https://github.com/Rudle0/seoul-subway-weather"><img src="assets/card_subway.svg" width="49%" alt="Subway × Weather"/></a>
+  <a href="https://github.com/Rudle0/fraud-detection"><img src="assets/card_fraud.svg" width="49%" alt="Card Fraud Detection"/></a>
 </p>
 
 <details>
