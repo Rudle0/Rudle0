@@ -12,6 +12,8 @@ CARDS = [
      "비 효과 −2.3%", "교란 5단계 통제 · 예측 MAPE 2.92%", ["Regression", "Time Series", "RF"], "#26de81", True),
     ("fraud", "💳", "Card Fraud Detection", "사기 0.12%, 어떤 숫자를 믿어야 할까?",
      "상위 100건 중 58건 적중", "PR-AUC 무작위의 97배 · 검증 함정 3종", ["Imbalanced", "Boosting", "Cost Analysis"], "#fc5c65", True),
+    ("churn", "🛒", "E-commerce Churn", "이 고객, 6개월 안에 다시 살까?",
+     "정의만 바꿔도 AUC 0.80 → 1.00", "누수·생존편향 검증 · 쿠폰 기대이익", ["Classification", "Leakage", "Profit"], "#f7b731", True),
 ]
 FONT = "'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
 

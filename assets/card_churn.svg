@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200">
+<style>
+  text { font-family: 'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif; }
+  .title { font-size: 19px; font-weight: 700; fill: #e6edf3; }
+  .q { font-size: 13.5px; fill: #9da7b3; }
+  .m { font-size: 20px; font-weight: 800; fill: #f7b731; }
+  .m2 { font-size: 13px; fill: #c9d1d9; }
+  .tag { font-size: 11.5px; font-weight: 600; fill: #f7b731; }
+  .badge { font-size: 10.5px; font-weight: 800; fill: #0d1117; letter-spacing: .5px; }
+  .bar { animation: grow 1.2s ease-out forwards; transform-origin: left; transform: scaleX(0); }
+  @keyframes grow { to { transform: scaleX(1); } }
+</style>
+<defs><clipPath id="card"><rect x="1" y="1" width="418" height="198" rx="14"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect x="1" y="1" width="418" height="198" rx="14" fill="url(#bg)" stroke="#f7b731" stroke-opacity="0.45"/>
+<rect class="bar" x="1" y="1" width="418" height="5" fill="#f7b731" clip-path="url(#card)"/>
+<rect x="318" y="18" width="78" height="20" rx="10" fill="#f7b731"/><text x="357" y="32" class="badge" text-anchor="middle">ADVANCED</text>
+<text x="24" y="44" class="title">🛒 E-commerce Churn</text>
+<text x="24" y="74" class="q">이 고객, 6개월 안에 다시 살까?</text>
+<text x="24" y="122" class="m">정의만 바꿔도 AUC 0.80 → 1.00</text>
+<text x="24" y="143" class="m2">누수·생존편향 검증 · 쿠폰 기대이익</text>
+<rect x="24" y="160" width="115" height="22" rx="11" fill="#f7b731" fill-opacity="0.15"/><text x="81" y="175" class="tag" text-anchor="middle">Classification</text><rect x="146.8" y="160" width="64" height="22" rx="11" fill="#f7b731" fill-opacity="0.15"/><text x="179" y="175" class="tag" text-anchor="middle">Leakage</text><rect x="219.20000000000002" y="160" width="57" height="22" rx="11" fill="#f7b731" fill-opacity="0.15"/><text x="248" y="175" class="tag" text-anchor="middle">Profit</text>
+</svg>
