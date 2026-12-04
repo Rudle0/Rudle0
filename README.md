@@ -13,7 +13,9 @@
 ## 👋 About Me
 
 - 🔍 데이터로 문제를 정의하고, 분석으로 답을 찾는 걸 좋아합니다
-- 🎓 지금은 **POSCO K-Digital 데이터분석 4기**에서 Python·SQL 기반 데이터 분석을 공부하고 있습니다
+- 📜 **ADP(데이터분석 전문가)** 자격을 취득했습니다
+- 🎓 **POSCO K-Digital 데이터분석 4기**에서 Python·SQL 기반 데이터 분석을 공부하고 있습니다
+- 🧪 숫자 하나를 내기 전에 "이 숫자를 믿어도 되나"를 먼저 검증합니다 — 교란변수, 시간 누수, 불균형 지표
 
 <!-- 원하면 아래 줄 주석을 풀어서 쓰세요 -->
 <!-- - 성균관대학교 수학과 / 시스템경영학과 -->
@@ -36,10 +38,8 @@
 ## 🚀 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Rudle0/power-demand-forecast"><img src="assets/card_power.svg" width="49%" alt="Power Demand Forecast"/></a>
-  <a href="https://github.com/Rudle0/customer-segmentation"><img src="assets/card_segment.svg" width="49%" alt="Customer Segmentation"/></a>
-  <a href="https://github.com/Rudle0/email-ab-test"><img src="assets/card_abtest.svg" width="49%" alt="Email A/B Test"/></a>
-  <a href="https://github.com/Rudle0/diamond-price-analysis"><img src="assets/card_diamond.svg" width="49%" alt="Diamond Price Paradox"/></a>
+  <a href="https://github.com/Rudle0/seoul-apt-price"><img src="assets/card_apt.svg" width="49%" alt="Seoul Apartment Price"/></a>
+  <a href="https://github.com/Rudle0/seoul-subway-weather"><img src="assets/card_subway.svg" width="49%" alt="Subway × Weather"/></a>
 </p>
 
 <details>
@@ -49,13 +49,12 @@
 | 저장소 | 내용 |
 |---|---|
 | [data-analysis-4](https://github.com/Rudle0/data-analysis-4) | NumPy·pandas 기초부터 데이터 정제·이상 탐지까지, 데이터분석 과정 실습과 문제 풀이 |
-| [KNA_smart_maintenance_4th](https://github.com/Rudle0/KNA_smart_maintenance_4th) | 스마트 유지보수 데이터 파이프라인 실습 |
 
 </details>
 
 ## 🌱 Now
 
-- 📊 통계 검정(ANOVA·상관분석·비모수 검정) 정리 중
+- 📊 회귀·시계열·불균형 분류 포트폴리오 정리 중
 - 🗄️ SQL로 데이터 다루기 (Sakila DB 실습)
 
 <p align="center">

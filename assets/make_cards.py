@@ -6,14 +6,10 @@ from pathlib import Path
 
 CARDS = [
     # (파일명, 이모지, 제목, 질문, 지표1, 지표2, 태그, 강조색, 심화 여부)
-    ("power", "⚡", "Power Demand Forecast", "내일 전국 전력수요를 얼마나 정확히 예측할 수 있을까?",
-     "MAPE 3.32%", "naive 대비 오차 −45%", ["Time Series", "Public Data", "GBM"], "#f7b731", True),
-    ("segment", "🛒", "Customer Segmentation", "고객 세분화는 정말 쓸모 있을까?",
-     "1.06M 거래", "군집 검증 4단계", ["Clustering", "RFM", "Validation"], "#26de81", True),
-    ("abtest", "📧", "Email A/B Test", "6.4만 명 실험, 어떤 이메일을 보내야 할까?",
-     "전환율 +119%", "검정력 96%", ["Hypothesis Test", "Bootstrap"], "#45aaf2", False),
-    ("diamond", "💎", "Diamond Price Paradox", "왜 좋은 컷의 다이아몬드가 더 싸 보일까?",
-     "R² 0.982", "교란 변수 통제", ["EDA", "Regression"], "#a55eea", False),
+    ("apt", "🏢", "Seoul Apartment Price", "서울 아파트값은 무엇이 결정할까?",
+     "R² 0.412 → 0.655", "위치 통제로 누락변수 편의 측정", ["Regression", "VIF", "Interaction"], "#45aaf2", True),
+    ("subway", "🚇", "Subway × Weather", "비 오는 날 지하철 승객은 줄어들까?",
+     "비 효과 −2.3%", "교란 5단계 통제 · 예측 MAPE 2.92%", ["Regression", "Time Series", "RF"], "#26de81", True),
 ]
 FONT = "'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif"
 
